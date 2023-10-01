@@ -1,0 +1,33 @@
+flowchart TD
+    A[Login Warga] --> B{Autentikasi Berhasil?}
+    B -->|Tidak| C[Tampilkan Error & Kembali ke Login]
+    B -->|Ya| D[Dashboard Warga]
+
+    D --> E[Lihat Profil & Data Keluarga]
+    D --> F[Riwayat Pembayaran Iuran]
+    D --> G[Pengumuman & Kegiatan]
+    D --> H[Buat Pengaduan]
+    D --> I[Notifikasi Telegram]
+
+    E --> E1[Update Data Pribadi]
+    E --> E2[Lihat Data Kartu Keluarga]
+    E --> E3[Download Kartu Keluarga]
+
+    F --> F1[Lihat Status Iuran]
+    F --> F2[Riwayat Pembayaran]
+    F --> F3[Download Bukti Bayar]
+    F --> F4[Reminder Pembayaran]
+
+    G --> G1[Baca Pengumuman Terbaru]
+    G --> G2[Lihat Jadwal Kegiatan]
+    G --> G3[Daftar Kegiatan]
+
+    H --> H1[Isi Form Pengaduan]
+    H --> H2[Upload Dokumen Pendukung]
+    H --> H3[Submit Pengaduan]
+    H --> H4[Track Status Pengaduan]
+    H --> H5[Terima Notifikasi Update]
+
+    I --> I1[Hubungkan Akun Telegram]
+    I --> I2[Atur Preferensi Notifikasi]
+    I --> I3[Terima Notifikasi Real-time]

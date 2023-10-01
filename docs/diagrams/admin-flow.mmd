@@ -1,0 +1,37 @@
+flowchart TD
+    A[Login Admin] --> B{Autentikasi Berhasil?}
+    B -->|Tidak| C[Tampilkan Error & Kembali ke Login]
+    B -->|Ya| D[Dashboard Admin]
+
+    D --> E[Manajemen Warga]
+    D --> F[Manajemen Keuangan]
+    D --> G[Manajemen Pengumuman]
+    D --> H[Manajemen Pengaduan]
+    D --> I[Laporan & Analytics]
+    D --> J[Pengaturan Sistem]
+
+    E --> E1[Tambah/Edit Warga]
+    E --> E2[Import Data Warga]
+    E --> E3[Kelola Kartu Keluarga]
+    E --> E4[Export Data Warga]
+
+    F --> F1[Input Transaksi Keuangan]
+    F --> F2[Generate Tagihan Iuran]
+    F --> F3[Laporan Keuangan]
+    F --> F4[Backup Database]
+
+    G --> G1[Buat Pengumuman Baru]
+    G --> G2[Kirim Notifikasi Telegram]
+    G --> G3[Jadwal Kegiatan]
+
+    H --> H1[Review Pengaduan]
+    H --> H2[Update Status Pengaduan]
+    H --> H3[Generate Surat Tanggapan]
+
+    I --> I1[Dashboard Analytics]
+    I --> I2[Export Laporan]
+    I --> I3[Monitor Aktivitas User]
+
+    J --> J1[Kelola Role & Permission]
+    J --> J2[Konfigurasi Bot Telegram]
+    J --> J3[Backup & Restore]

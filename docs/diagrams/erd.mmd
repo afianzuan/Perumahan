@@ -1,0 +1,19 @@
+erDiagram
+    users ||--o{ warga : "has profile"
+    users ||--o{ pengumuman : creates
+    users ||--o{ kegiatan : creates
+    users ||--o{ keuangan : creates
+    users ||--o{ pengaduan : submits
+
+    warga ||--|| kartu_keluarga : "belongs to"
+    warga ||--o{ pembayaran_iuran : "makes payments"
+
+    kartu_keluarga ||--o{ warga : "has members"
+    kartu_keluarga ||--o{ pembayaran_iuran : "family payments"
+
+    jenis_iuran ||--o{ pembayaran_iuran : "payment type"
+    jenis_iuran ||--o{ keuangan : "transaction type"
+
+    kategori_surat ||--o{ pengaduan : "complaint category"
+
+    pengumuman ||--o{ telegram_log : "notification logs"

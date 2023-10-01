@@ -1,0 +1,55 @@
+/* Custom Swiper Styles for Kegiatan Section */
+.kegiatan-swiper .swiper-pagination {
+    bottom: -50px !important;
+}
+
+.kegiatan-swiper .swiper-pagination-bullet {
+    width: 12px !important;
+    height: 12px !important;
+    background-color: #cbd5e1 !important;
+    opacity: 1 !important;
+    transition: all 0.3s ease !important;
+}
+
+.kegiatan-swiper .swiper-pagination-bullet-active {
+    background-color: #2563eb !important;
+    transform: scale(1.2) !important;
+}
+
+.kegiatan-swiper .swiper-pagination-bullet:hover {
+    background-color: #94a3b8 !important;
+}
+
+/* Hide default swiper navigation buttons */
+.kegiatan-swiper .swiper-button-next,
+.kegiatan-swiper .swiper-button-prev {
+    display: none !important;
+}
+
+/* Custom navigation button styles */
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+    transition: all 0.3s ease;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+    transform: translateY(-50%) scale(1.1);
+    box-shadow:
+        0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .swiper-button-prev-custom,
+    .swiper-button-next-custom {
+        width: 10px !important;
+        height: 10px !important;
+        transform: translateY(-50%) scale(0.8);
+    }
+
+    .kegiatan-swiper .swiper-pagination {
+        bottom: -40px !important;
+    }
+}

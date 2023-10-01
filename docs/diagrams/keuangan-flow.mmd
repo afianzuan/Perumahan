@@ -1,0 +1,29 @@
+flowchart TD
+    A[Login Admin Keuangan] --> B{Autentikasi Berhasil?}
+    B -->|Tidak| C[Tampilkan Error & Kembali ke Login]
+    B -->|Ya| D[Dashboard Keuangan]
+
+    D --> E[Manajemen Iuran]
+    D --> F[Transaksi Keuangan]
+    D --> G[Laporan Keuangan]
+    D --> H[Penagihan & Reminder]
+
+    E --> E1[Set Jenis Iuran Baru]
+    E --> E2[Update Tarif Iuran]
+    E --> E3[Generate Tagihan Bulanan]
+    E --> E4[Kelola Periode Iuran]
+
+    F --> F1[Input Pemasukan]
+    F --> F2[Input Pengeluaran]
+    F --> F3[Rekonsiliasi Bank]
+    F --> F4[Approve Pembayaran]
+
+    G --> G1[Laporan Bulanan]
+    G --> G2[Laporan Tahunan]
+    G --> G3[Cash Flow Report]
+    G --> G4[Export ke Excel/PDF]
+
+    H --> H1[Kirim Reminder Iuran]
+    H --> H2[Generate Surat Tagihan]
+    H --> H3[Track Tunggakan]
+    H --> H4[Notifikasi via Telegram]

@@ -1,0 +1,22 @@
+---
+config:
+  layout: dagre
+---
+flowchart TD
+    A["User Telegram"] --> B["Start Bot"]
+    B --> C{"User Terdaftar?"}
+    C -- Tidak --> D["Minta Token Koneksi"]
+    C -- Ya --> E["Tampilkan Menu Bot"]
+    D --> D1["Input Token dari Website"]
+    D1 --> D2{"Token Valid?"}
+    D2 -- Tidak --> D3["Token Invalid - Coba Lagi"]
+    D2 -- Ya --> D4["Akun Terhubung"]
+    D4 --> E
+    E --> F["Menu Utama"] & G["Info Profil"] & H["Status Koneksi"] & I["Bantuan"]
+    F --> F1["Cek Status Iuran"] & F2["Pengumuman Terbaru"] & F3["Status Pengaduan"]
+    G --> G1["Data Personal"] & G2["Data Keluarga"] & G3["Info Iuran"]
+    H --> H1["Status Koneksi Akun"] & H2["Last Login Info"] & H3["Pengaturan Notifikasi"]
+    I --> I1["Daftar Perintah"] & I2["Cara Penggunaan"] & I3["Kontak Admin"]
+    J["Sistem Backend"] --> K["Event Trigger"]
+    K --> L["Kirim Notifikasi"]
+    L --> M["Pengumuman Baru"] & N["Reminder Iuran"] & O["Update Pengaduan"] & P["Info Kegiatan"]
